@@ -1,2 +1,1 @@
-Smart City Description Definition Language
-Alexandria
+Smart City Description Definition Language - Alexandria
